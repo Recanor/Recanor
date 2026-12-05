@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" preserveAspectRatio="none" role="presentation">
+  <defs><linearGradient id="w" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#14060a"/><stop offset="1" stop-color="#3a0b17"/></linearGradient></defs>
+  <rect width="1200" height="120" fill="url(#w)"/>
+  <path fill="#e11d48" fill-opacity=".35"><animate attributeName="d" dur="7s" repeatCount="indefinite" values="M0 60 Q150 20 300 60 T600 60 T900 60 T1200 60 V120 H0Z;M0 60 Q150 100 300 60 T600 60 T900 60 T1200 60 V120 H0Z;M0 60 Q150 20 300 60 T600 60 T900 60 T1200 60 V120 H0Z"/></path>
+  <path fill="#ff4d6d" fill-opacity=".25"><animate attributeName="d" dur="9s" repeatCount="indefinite" values="M0 75 Q200 45 400 75 T800 75 T1200 75 V120 H0Z;M0 75 Q200 105 400 75 T800 75 T1200 75 V120 H0Z;M0 75 Q200 45 400 75 T800 75 T1200 75 V120 H0Z"/></path>
+  <text x="600" y="98" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="18" font-weight="600" fill="#fecdd6">Thanks for stopping by · شكراً لزيارتك ❤</text>
+</svg>

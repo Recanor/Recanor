@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 30" width="1200" height="30" role="presentation">
+  <defs>
+    <linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#e11d48" stop-opacity="0"/><stop offset="1" stop-color="#e11d48"/></linearGradient>
+    <linearGradient id="gr" x1="0" x2="1"><stop offset="0" stop-color="#e11d48"/><stop offset="1" stop-color="#ff4d6d" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect x="100" y="14" width="470" height="2" rx="1" fill="url(#gl)" opacity=".6"/>
+  <rect x="630" y="14" width="470" height="2" rx="1" fill="url(#gr)" opacity=".6"/>
+  <circle r="4.5" cy="15" fill="#e11d48"><animate attributeName="cx" values="100;570;100" dur="5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".4;1;.4" dur="2.5s" repeatCount="indefinite"/></circle>
+  <circle r="4.5" cy="15" fill="#ff4d6d"><animate attributeName="cx" values="1100;630;1100" dur="5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".4;1;.4" dur="2.5s" repeatCount="indefinite"/></circle>
+  <g transform="translate(600 15)"><path d="M0 -10l9 10 -9 10 -9 -10z" fill="#e11d48"><animateTransform attributeName="transform" type="scale" values="1;1.25;1" dur="2.4s" repeatCount="indefinite"/></path><path d="M0 -4l4 4 -4 4 -4 -4z" fill="#fff"/></g>
+</svg>
