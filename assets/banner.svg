@@ -19,7 +19,7 @@
 <rect x="302" y="198" width="64" height="6" rx="3" fill="#fff"/>
 <g font-family="'Segoe UI',Tahoma,Arial,sans-serif" fill="#fff">
 <text x="382" y="208" font-size="26" font-weight="700">ريكانور</text>
-<text x="877" y="206" text-anchor="end" font-size="20" font-weight="700" fill="#ffe3e6" font-family="Consolas,'Courier New',monospace">@su9xv</text>
+<text x="877" y="206" text-anchor="end" font-size="20" font-weight="700" fill="#ffe3e6" font-family="Consolas,'Courier New',monospace">@Recanor</text>
 <g font-size="26" font-weight="600" fill="#fff">
 <text x="302" y="268">Building <tspan font-weight="800">websites</tspan><animate attributeName="opacity" values="1;1;0;0;0;1" keyTimes="0;.28;.33;.66;.95;1" dur="9s" repeatCount="indefinite"/></text>
 <text x="302" y="268">Creating <tspan font-weight="800">designs</tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.30;.36;.62;.68;1" dur="9s" repeatCount="indefinite"/></text>

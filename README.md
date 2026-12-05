@@ -34,7 +34,7 @@
 <table>
   <tr>
     <td valign="top">
-      <h3>🎮 <a href="https://github.com/su9xv/ff-api-panel">ff-api-panel</a></h3>
+      <h3>🎮 <a href="https://github.com/Recanor/ff-api-panel">ff-api-panel</a></h3>
       <p>Overview, pricing and API guide for <a href="https://ff-api.com/">FF API PANEL</a> — Free Fire &amp; PUBG lookup and code redemption.</p>
       <p dir="rtl">شرح المنصة والباقات وطريقة الربط عبر API.</p>
       <sub><code>Docs</code> · <code>API</code> · <code>Examples</code></sub>
