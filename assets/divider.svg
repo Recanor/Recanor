@@ -1,11 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 30" width="1200" height="30" role="presentation">
-  <defs>
-    <linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#e11d48" stop-opacity="0"/><stop offset="1" stop-color="#e11d48"/></linearGradient>
-    <linearGradient id="gr" x1="0" x2="1"><stop offset="0" stop-color="#e11d48"/><stop offset="1" stop-color="#ff4d6d" stop-opacity="0"/></linearGradient>
-  </defs>
-  <rect x="100" y="14" width="470" height="2" rx="1" fill="url(#gl)" opacity=".6"/>
-  <rect x="630" y="14" width="470" height="2" rx="1" fill="url(#gr)" opacity=".6"/>
-  <circle r="4.5" cy="15" fill="#e11d48"><animate attributeName="cx" values="100;570;100" dur="5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".4;1;.4" dur="2.5s" repeatCount="indefinite"/></circle>
-  <circle r="4.5" cy="15" fill="#ff4d6d"><animate attributeName="cx" values="1100;630;1100" dur="5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".4;1;.4" dur="2.5s" repeatCount="indefinite"/></circle>
-  <g transform="translate(600 15)"><path d="M0 -10l9 10 -9 10 -9 -10z" fill="#e11d48"><animateTransform attributeName="transform" type="scale" values="1;1.25;1" dur="2.4s" repeatCount="indefinite"/></path><path d="M0 -4l4 4 -4 4 -4 -4z" fill="#fff"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 44" width="1200" height="44" role="presentation">
+<defs>
+<linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#E11D2E" stop-opacity="0"/><stop offset="1" stop-color="#E11D2E"/></linearGradient>
+<linearGradient id="gr" x1="0" x2="1"><stop offset="0" stop-color="#E11D2E"/><stop offset="1" stop-color="#E11D2E" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="80" y="21" width="470" height="2" rx="1" fill="url(#gl)" opacity=".7"/>
+<rect x="650" y="21" width="470" height="2" rx="1" fill="url(#gr)" opacity=".7"/>
+<circle r="4" cy="22" fill="#E11D2E"><animate attributeName="cx" values="80;550;80" dur="5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".4;1;.4" dur="2.5s" repeatCount="indefinite"/></circle>
+<circle r="4" cy="22" fill="#E11D2E"><animate attributeName="cx" values="1120;650;1120" dur="5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".4;1;.4" dur="2.5s" repeatCount="indefinite"/></circle>
+<g transform="translate(600 22)"><g><animateTransform attributeName="transform" type="scale" values="1;1.18;1" dur="2.4s" repeatCount="indefinite"/>
+<path transform="translate(-16.3 -15.2) scale(0.15)" d="M60.50 0.25L5.38 105.38L5.88 106.25L31.00 106.25L31.88 107.62L0.00 201.88L132.88 69.38L132.38 68.62L70.12 68.62L69.12 67.38L69.00 55.75L69.88 55.12L145.62 55.12L149.38 55.88L153.12 57.75L156.88 61.12L158.88 64.12L160.50 68.88L160.75 73.50L158.62 80.00L93.88 157.12L208.75 202.25L208.50 201.00L165.00 141.00L165.25 139.75L205.62 94.25L209.50 88.12L213.50 79.00L215.50 71.75L216.62 63.38L216.62 55.88L215.75 48.75L213.88 41.38L211.75 35.75L208.50 29.38L204.75 23.75L197.62 15.88L188.62 9.00L178.25 3.88L167.25 0.88L157.62 0.00Z" fill="#E11D2E"/></g></g>
 </svg>
