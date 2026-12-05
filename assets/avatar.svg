@@ -1,18 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
-  <defs>
-    <linearGradient id="bgd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b0d19"/><stop offset="1" stop-color="#14050a"/></linearGradient>
-    <linearGradient id="m" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9db0"/><stop offset=".5" stop-color="#ff3d63"/><stop offset="1" stop-color="#c8123f"/></linearGradient>
-    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#ff4d6d" stroke-opacity=".09"/></pattern>
-    <radialGradient id="glow" cx=".5" cy=".42" r=".6"><stop offset="0" stop-color="#e11d48" stop-opacity=".42"/><stop offset="1" stop-color="#e11d48" stop-opacity="0"/></radialGradient>
-    <filter id="drop" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#e11d48" flood-opacity=".55"/></filter>
-    <filter id="rs" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="2.5" flood-color="#5a0a1d" flood-opacity=".55"/></filter>
-  </defs>
-  <rect width="200" height="200" fill="url(#bgd)"/><rect width="200" height="200" fill="url(#grid)"/><rect width="200" height="200" fill="url(#glow)"/>
-  <g transform="translate(100 100) scale(.9) translate(-100 -100)"><g filter="url(#drop)">
-    <path d="M100 32L160 66V134L100 168L40 134V66Z" fill="url(#m)"/>
-    <path d="M100 32L160 66L100 100L40 66Z" fill="#fff" opacity=".24"/>
-    <path d="M100 100L160 66V134L100 168Z" fill="#000" opacity=".2"/>
-    <path d="M100 32L160 66V134L100 168L40 134V66Z" fill="none" stroke="#ffd0da" stroke-opacity=".65" stroke-width="2" stroke-linejoin="round"/>
-  </g>
-  <path filter="url(#rs)" fill="#fff" fill-rule="evenodd" d="M76 68H108C128 68 134 82 134 90C134 100 128 106 120 108L138 132H118L102 110H92V132H76ZM92 82V97H106C112 97 116 94 116 89.5C116 85 112 82 106 82Z"/></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512"><defs>
+<linearGradient id="bgd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b0d19"/><stop offset="1" stop-color="#14050a"/></linearGradient>
+<linearGradient id="m" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7a93"/><stop offset=".55" stop-color="#ff2d55"/><stop offset="1" stop-color="#c8123f"/></linearGradient>
+<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#ff4d6d" stroke-opacity=".09"/></pattern>
+<radialGradient id="glow" cx=".5" cy=".42" r=".6"><stop offset="0" stop-color="#e11d48" stop-opacity=".42"/><stop offset="1" stop-color="#e11d48" stop-opacity="0"/></radialGradient>
+<filter id="drop" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#e11d48" flood-opacity=".55"/></filter>
+<mask id="mk" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="400"><rect width="400" height="400" fill="#fff"/><path d="M158 162H226L176 262" fill="none" stroke="#000" stroke-width="15"/></mask>
+</defs><rect x="8" y="8" width="184" height="184" rx="46" fill="url(#bgd)"/><rect x="8" y="8" width="184" height="184" rx="46" fill="url(#grid)"/><rect x="8" y="8" width="184" height="184" rx="46" fill="url(#glow)"/><rect x="9.5" y="9.5" width="181" height="181" rx="44.5" fill="none" stroke="#ff4d6d" stroke-opacity=".4" stroke-width="2"/><g transform="translate(-10 -9.5) scale(.55)" filter="url(#drop)"><g mask="url(#mk)"><path d="M152 98H250A58 58 0 0 1 308 160Q308 196 266 238L302 300L186 262L160 216L92 300L126 204H98Z" fill="url(#m)"/></g></g></svg>
