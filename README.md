@@ -6,7 +6,6 @@
 
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-contact%20me-e11d48?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/962791940357)
 [![Telegram](https://img.shields.io/badge/Telegram-@su9xv-e11d48?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/su9xv)
-[![Store](https://img.shields.io/badge/XZ%20Design-store-e11d48?style=for-the-badge&logo=googlechrome&logoColor=white)](https://su9xv.github.io/)
 
 </div>
 
@@ -25,7 +24,7 @@
 | | |
 |:-:|---|
 | 🌐 | **Websites · مواقع** — clean, fast static sites on GitHub Pages and beyond. |
-| 🎨 | **Designs · تصاميم** — logos, banners, posters and more through XZ Design. |
+| 🎨 | **Designs · تصاميم** — logos, banners, posters and more. |
 | ⚙️ | **Tools & docs · أدوات وتوثيق** — API guides, examples and bots. |
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
@@ -34,17 +33,11 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td valign="top">
       <h3>🎮 <a href="https://github.com/su9xv/ff-api-panel">ff-api-panel</a></h3>
       <p>Overview, pricing and API guide for <a href="https://ff-api.com/">FF API PANEL</a> — Free Fire &amp; PUBG lookup and code redemption.</p>
       <p dir="rtl">شرح المنصة والباقات وطريقة الربط عبر API.</p>
       <sub><code>Docs</code> · <code>API</code> · <code>Examples</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎨 <a href="https://su9xv.github.io/">XZ Design</a></h3>
-      <p>Store for logos, banners, posters and more.</p>
-      <p dir="rtl">متجر لشراء التصاميم واللوحات والشعارات والبوسترات وغيرها.</p>
-      <sub><code>HTML</code> · <code>Store</code></sub>
     </td>
   </tr>
 </table>
