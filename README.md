@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Abdullah — su9xv">
+<img src="assets/banner.svg" width="100%" alt="Rekanor — su9xv">
 
 <br>
 
@@ -13,9 +13,9 @@
 
 ## 👋 About me · نبذة عني
 
-**EN** — I'm Abdullah. I build websites, create designs and ship small tools around them.
+**EN** — I'm Rekanor. I build websites, create designs and ship small tools around them.
 
-**AR** — أنا عبدالله. أبني المواقع وأصمّم وأطوّر أدوات تخدمها.
+**AR** — أنا ريكانور. أبني المواقع وأصمّم وأطوّر أدوات تخدمها.
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
