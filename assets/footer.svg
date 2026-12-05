@@ -1,7 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" preserveAspectRatio="none" role="presentation">
-  <defs><linearGradient id="w" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#14060a"/><stop offset="1" stop-color="#3a0b17"/></linearGradient></defs>
-  <rect width="1200" height="120" fill="url(#w)"/>
-  <path fill="#e11d48" fill-opacity=".35"><animate attributeName="d" dur="7s" repeatCount="indefinite" values="M0 60 Q150 20 300 60 T600 60 T900 60 T1200 60 V120 H0Z;M0 60 Q150 100 300 60 T600 60 T900 60 T1200 60 V120 H0Z;M0 60 Q150 20 300 60 T600 60 T900 60 T1200 60 V120 H0Z"/></path>
-  <path fill="#ff4d6d" fill-opacity=".25"><animate attributeName="d" dur="9s" repeatCount="indefinite" values="M0 75 Q200 45 400 75 T800 75 T1200 75 V120 H0Z;M0 75 Q200 105 400 75 T800 75 T1200 75 V120 H0Z;M0 75 Q200 45 400 75 T800 75 T1200 75 V120 H0Z"/></path>
-  <text x="600" y="98" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="18" font-weight="600" fill="#fecdd6">Thanks for stopping by · شكراً لزيارتك ❤</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170" role="img" aria-label="Thanks for stopping by">
+<defs><clipPath id="r"><rect width="1200" height="170" rx="26"/></clipPath>
+<linearGradient id="b" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="s" width="30" height="30" patternUnits="userSpaceOnUse" patternTransform="rotate(-30)"><rect width="2" height="30" fill="#000" opacity=".06"/></pattern></defs>
+<g clip-path="url(#r)">
+<rect width="1200" height="170" fill="#E11D2E"/><rect width="1200" height="170" fill="url(#s)"/>
+<rect x="-400" y="-20" width="240" height="220" fill="url(#b)" transform="skewX(-20)"><animate attributeName="x" values="-400;1500" dur="7s" repeatCount="indefinite"/></rect>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="4s" repeatCount="indefinite"/>
+<path transform="translate(150 38) scale(.42)" d="M60.50 0.25L5.38 105.38L5.88 106.25L31.00 106.25L31.88 107.62L0.00 201.88L132.88 69.38L132.38 68.62L70.12 68.62L69.12 67.38L69.00 55.75L69.88 55.12L145.62 55.12L149.38 55.88L153.12 57.75L156.88 61.12L158.88 64.12L160.50 68.88L160.75 73.50L158.62 80.00L93.88 157.12L208.75 202.25L208.50 201.00L165.00 141.00L165.25 139.75L205.62 94.25L209.50 88.12L213.50 79.00L215.50 71.75L216.62 63.38L216.62 55.88L215.75 48.75L213.88 41.38L211.75 35.75L208.50 29.38L204.75 23.75L197.62 15.88L188.62 9.00L178.25 3.88L167.25 0.88L157.62 0.00Z" fill="#fff"/></g>
+<g font-family="'Segoe UI',Tahoma,Arial,sans-serif" fill="#fff">
+<text x="270" y="86" font-size="40" font-weight="800" letter-spacing="1">Thanks for stopping by</text>
+<text x="272" y="128" font-size="26" font-weight="600" fill="#ffe3e6">شكراً لزيارتك · Recanor</text></g>
+<path transform="translate(1000 34) scale(.5)" d="M60.50 0.25L5.38 105.38L5.88 106.25L31.00 106.25L31.88 107.62L0.00 201.88L132.88 69.38L132.38 68.62L70.12 68.62L69.12 67.38L69.00 55.75L69.88 55.12L145.62 55.12L149.38 55.88L153.12 57.75L156.88 61.12L158.88 64.12L160.50 68.88L160.75 73.50L158.62 80.00L93.88 157.12L208.75 202.25L208.50 201.00L165.00 141.00L165.25 139.75L205.62 94.25L209.50 88.12L213.50 79.00L215.50 71.75L216.62 63.38L216.62 55.88L215.75 48.75L213.88 41.38L211.75 35.75L208.50 29.38L204.75 23.75L197.62 15.88L188.62 9.00L178.25 3.88L167.25 0.88L157.62 0.00Z" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".4" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="0" y="162" width="1200" height="8" fill="#000" opacity=".12"/>
+<rect x="-300" y="162" width="300" height="8" fill="#fff" opacity=".85"><animate attributeName="x" values="-300;1200" dur="3.5s" repeatCount="indefinite"/></rect>
+</g></svg>
