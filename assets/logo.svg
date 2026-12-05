@@ -1,21 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Recanor logo">
   <defs>
-    <linearGradient id="bgd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b0d19"/><stop offset="1" stop-color="#1a060c"/></linearGradient>
-    <linearGradient id="m" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8fa3"/><stop offset="1" stop-color="#e11d48"/></linearGradient>
-    <linearGradient id="m2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5a7a"/><stop offset="1" stop-color="#b3103a"/></linearGradient>
-    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#ff4d6d" stroke-opacity=".10"/></pattern>
-    <radialGradient id="glow" cx=".5" cy=".4" r=".6"><stop offset="0" stop-color="#e11d48" stop-opacity=".35"/><stop offset="1" stop-color="#e11d48" stop-opacity="0"/></radialGradient>
+    <linearGradient id="bgd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b0d19"/><stop offset="1" stop-color="#14050a"/></linearGradient>
+    <linearGradient id="m" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9db0"/><stop offset=".5" stop-color="#ff3d63"/><stop offset="1" stop-color="#c8123f"/></linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#ff4d6d" stroke-opacity=".09"/></pattern>
+    <radialGradient id="glow" cx=".5" cy=".42" r=".6"><stop offset="0" stop-color="#e11d48" stop-opacity=".42"/><stop offset="1" stop-color="#e11d48" stop-opacity="0"/></radialGradient>
+    <filter id="drop" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#e11d48" flood-opacity=".55"/></filter>
+    <filter id="rs" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="2.5" flood-color="#5a0a1d" flood-opacity=".55"/></filter>
   </defs>
-  <rect x="8" y="8" width="184" height="184" rx="46" fill="url(#bgd)"/>
-  <rect x="8" y="8" width="184" height="184" rx="46" fill="url(#grid)"/>
-  <rect x="8" y="8" width="184" height="184" rx="46" fill="url(#glow)"/>
-  <rect x="9" y="9" width="182" height="182" rx="45" fill="none" stroke="#ff4d6d" stroke-opacity=".45" stroke-width="2"/>
-  <g transform="translate(-6 0)">
-    <mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="200" height="200"><rect width="200" height="200" fill="#fff"/><path d="M40 114L88 90V101L40 126Z" fill="#000"/></mask>
-    <g mask="url(#cut)">
-      <path d="M52 42H88V158H52Z" fill="url(#m)"/>
-      <path d="M88 42L148 76V96L88 128ZM88 64V102L122 83Z" fill="url(#m)" fill-rule="evenodd"/>
-      <path d="M104 119L140 100L160 158H122Z" fill="url(#m2)"/>
-    </g>
+  <rect x="8" y="8" width="184" height="184" rx="46" fill="url(#bgd)"/><rect x="8" y="8" width="184" height="184" rx="46" fill="url(#grid)"/><rect x="8" y="8" width="184" height="184" rx="46" fill="url(#glow)"/><rect x="9" y="9" width="182" height="182" rx="45" fill="none" stroke="#ff6b87" stroke-opacity=".4" stroke-width="2"/>
+  <g filter="url(#drop)">
+    <path d="M100 32L160 66V134L100 168L40 134V66Z" fill="url(#m)"/>
+    <path d="M100 32L160 66L100 100L40 66Z" fill="#fff" opacity=".24"/>
+    <path d="M100 100L160 66V134L100 168Z" fill="#000" opacity=".2"/>
+    <path d="M100 32L160 66V134L100 168L40 134V66Z" fill="none" stroke="#ffd0da" stroke-opacity=".65" stroke-width="2" stroke-linejoin="round"/>
   </g>
+  <path filter="url(#rs)" fill="#fff" fill-rule="evenodd" d="M76 68H108C128 68 134 82 134 90C134 100 128 106 120 108L138 132H118L102 110H92V132H76ZM92 82V97H106C112 97 116 94 116 89.5C116 85 112 82 106 82Z"/>
 </svg>
