@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Rekanor — su9xv">
+<img src="assets/banner.svg" width="100%" alt="Recanor — su9xv">
 
 <br>
 
@@ -13,7 +13,7 @@
 
 ## 👋 About me · نبذة عني
 
-**EN** — I'm Rekanor. I build websites, create designs and ship small tools around them.
+**EN** — I'm Recanor. I build websites, create designs and ship small tools around them.
 
 **AR** — أنا ريكانور. أبني المواقع وأصمّم وأطوّر أدوات تخدمها.
 

@@ -1,20 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220" width="760" height="220" role="img" aria-label="Rekanor — ريكانور">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220" width="760" height="220" role="img" aria-label="Recanor — ريكانور">
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5a7a"/><stop offset=".55" stop-color="#e11d48"/><stop offset="1" stop-color="#9f1239"/></linearGradient>
-    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="bgd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b0d19"/><stop offset="1" stop-color="#1a060c"/></linearGradient>
+    <linearGradient id="m" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8fa3"/><stop offset="1" stop-color="#e11d48"/></linearGradient>
+    <linearGradient id="m2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5a7a"/><stop offset="1" stop-color="#b3103a"/></linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#ff4d6d" stroke-opacity=".10"/></pattern>
+    <radialGradient id="glow" cx=".5" cy=".4" r=".6"><stop offset="0" stop-color="#e11d48" stop-opacity=".35"/><stop offset="1" stop-color="#e11d48" stop-opacity="0"/></radialGradient>
   </defs>
-  <g transform="translate(10 10)">
-    <rect x="8" y="8" width="184" height="184" rx="46" fill="url(#g)"/>
-    <rect x="8" y="8" width="184" height="184" rx="46" fill="url(#shine)"/>
-    <g transform="translate(0 0) scale(1)">
-    <path d="M58 48H112C140 48 156 64 156 86C156 104 146 116 130 121L98 121H86V152H58Z M86 72V99H110C120 99 128 94 128 85C128 77 120 72 110 72Z" fill="#ffffff" fill-rule="evenodd"/>
-    <path d="M94 118H128L164 152H128Z" fill="#ffd0da"/>
-    <path d="M164 30l5 11 11 5 -11 5 -5 11 -5 -11 -11 -5 11 -5z" fill="#ffffff" opacity=".95"/>
-  </g>
-  </g>
+  <g transform="translate(10 10)"><rect x="8" y="8" width="184" height="184" rx="46" fill="url(#bgd)"/>
+  <rect x="8" y="8" width="184" height="184" rx="46" fill="url(#grid)"/>
+  <rect x="8" y="8" width="184" height="184" rx="46" fill="url(#glow)"/>
+  <rect x="9" y="9" width="182" height="182" rx="45" fill="none" stroke="#ff4d6d" stroke-opacity=".45" stroke-width="2"/><g transform="translate(-6 0)">
+    <mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="200" height="200"><rect width="200" height="200" fill="#fff"/><path d="M40 114L88 90V101L40 126Z" fill="#000"/></mask>
+    <g mask="url(#cut)">
+      <path d="M52 42H88V158H52Z" fill="url(#m)"/>
+      <path d="M88 42L148 76V96L88 128ZM88 64V102L122 83Z" fill="url(#m)" fill-rule="evenodd"/>
+      <path d="M104 119L140 100L160 158H122Z" fill="url(#m2)"/>
+    </g>
+  </g></g>
   <g font-family="'Segoe UI','Google Sans',Arial,sans-serif">
-    <text x="238" y="112" font-size="82" font-weight="800" fill="#ffffff" letter-spacing="4">REKANOR</text>
+    <text x="238" y="112" font-size="82" font-weight="800" fill="#ffffff" letter-spacing="4">RECANOR</text>
     <rect x="242" y="128" width="64" height="6" rx="3" fill="#ff4d6d"/>
-    <text x="240" y="186" font-size="46" font-weight="700" fill="#ff8fa3" direction="ltr" font-family="'Segoe UI',Tahoma,Arial,sans-serif">ريكانور</text>
+    <text x="240" y="186" font-size="46" font-weight="700" fill="#ff8fa3" font-family="'Segoe UI',Tahoma,Arial,sans-serif">ريكانور</text>
   </g>
 </svg>
